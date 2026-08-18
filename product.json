@@ -1,0 +1,52 @@
+{
+  "name": "Zalo Number Checker API",
+  "brand": "CheckNumber",
+  "slug": "zalo-number-checker-api",
+  "repository": "checkernumber/zalo-number-checker-api",
+  "description": "Asynchronous file-based Zalo checks.",
+  "official_site": "https://checknumber.ai",
+  "landing_page": "https://checknumber.ai/products/zalo",
+  "canonical_docs": "https://docs.checknumber.ai/zalo-bulk-number-checker",
+  "dashboard": "https://platform.checknumber.ai",
+  "base_url": "https://api.checknumber.ai",
+  "mode": "async",
+  "auth": {
+    "type": "api_key",
+    "header": "X-API-Key"
+  },
+  "endpoints": {
+    "create_task": {
+      "method": "POST",
+      "path": "/v1/tasks"
+    },
+    "get_task": {
+      "method": "POST",
+      "path": "/v1/gettasks"
+    },
+    "balance": {
+      "method": "GET",
+      "path": "/v1/balance"
+    }
+  },
+  "input": {
+    "file_format": "text file, one E.164 phone number per line according to task type"
+  },
+  "products": [
+    {
+      "task_type": "zalo",
+      "name": "Number Checker",
+      "doc_slug": "zalo-bulk-number-checker",
+      "input_kind": "phone",
+      "min_numbers": 500,
+      "max_numbers": 10000000,
+      "result_fields": [
+        "number",
+        "activated"
+      ]
+    }
+  ],
+  "pricing_url": "https://checknumber.ai/pricing",
+  "maintainer": "CheckNumber",
+  "license": "MIT",
+  "last_reviewed": "2026-08-18"
+}
